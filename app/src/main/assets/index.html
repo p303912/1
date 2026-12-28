@@ -25,7 +25,7 @@
       }
       html, body { background: var(--x-bg); color: var(--x-text); overflow-x: hidden; }
       body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: var(--x-bg-grad); }
-      .page.x-app { max-width: none; padding: 0 0 88px; gap: 0; }
+      .page.x-app { max-width: none; padding: 0 0 104px; gap: 0; }
       .x-wrap { max-width: 640px; margin: 0 auto; padding: 0 16px; display: block; min-width: 0; }
       .x-card {
         background: transparent; border: 0; border-bottom: 1px solid var(--x-line); border-radius: 0; box-shadow: none;
@@ -49,7 +49,7 @@
 
       /* sections */
       .x-sec { position: relative; display: grid; gap: 12px; min-width: 0; }
-      #view-home .x-sec + .x-sec { margin-top: 32px; }
+      #view-home .x-sec + .x-sec { margin-top: 40px; }
       #view-home #model { margin-top: 16px; }
       .x-h { font: var(--type-heading); color: var(--x-text); display: flex; align-items: baseline; justify-content: space-between; gap: 8px; letter-spacing: .03em; margin: 0; }
       .x-h small { font: var(--type-small); color: var(--x-dim); }
@@ -84,7 +84,7 @@
 
       /* next event */
       .x-next { padding: 20px 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px 20px; align-items: center; }
-      .x-hero2__score { font-size: 40px; line-height: 1.1; font-weight: 600; color: var(--x-text); }
+      .x-hero2__score { font-size: 64px; line-height: 1; font-weight: 700; color: var(--x-text); letter-spacing: -.02em; }
       .x-next__lv { font-size: 28px; line-height: 1.2; font-weight: 400; color: var(--lc); }
       .x-next__when { font: var(--type-label); color: var(--x-text); margin-top: 6px; }
       .x-next__count { font: var(--type-small); color: var(--x-dim); margin-top: 2px; }
@@ -104,7 +104,7 @@
 
       /* 7-day */
       .x-days { display: grid; gap: 0; }
-      .x-day { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 8px; align-items: stretch; padding: 18px 0; }
+      .x-day { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 8px; align-items: stretch; padding: 22px 0; }
       .x-day + .x-day { border-top: 1px solid #262626; }
       .x-day__date { font: var(--type-label); color: var(--x-text); align-self: center; text-align: center; padding-left: 0; }
       .x-day__date small { display: block; font: var(--type-caption); color: var(--x-dim); }
@@ -137,8 +137,8 @@
       .x-spots__msg { color: var(--x-dim); font: var(--type-small); padding: 8px 2px; }
       /* satellite */
       .x-sat { padding: 12px; }
-      .x-sat__img { position: relative; width: 100%; aspect-ratio: 5 / 3; border-radius: 12px; overflow: hidden; background: rgba(0,0,0,.35); }
-      .x-sat__img img { position: absolute; display: block; max-width: none; width: 780%; height: 816.67%; left: 0; top: 0; }
+      .x-sat__img { position: relative; width: 100%; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; background: rgba(0,0,0,.35); }
+      .x-sat__img img { position: absolute; display: block; max-width: none; width: 780%; height: 1020.83%; left: 0; top: 0; }
       .x-sat__dot { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: #ff3b5c; box-shadow: 0 0 0 2px #fff; }
       .x-sat__msg { position: absolute; inset: 0; display: grid; place-items: center; color: var(--x-dim); font: var(--type-small); text-align: center; padding: 12px; }
       .x-sat__ctl { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; margin-top: 10px; }
@@ -175,7 +175,7 @@
       /* ins 风：动态圈、帖子头、操作栏、底部导航 */
       .x-story { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 14px; height: 44px; border: 0; border-radius: 0; background: transparent; color: var(--x-dim); font-size: 13px; font-weight: 400; cursor: pointer; flex: 0 0 auto; scroll-snap-align: start; white-space: nowrap; }
       .x-story[aria-pressed="true"] { color: var(--x-text); font-weight: 600; box-shadow: inset 0 -2px 0 #fa7e1e; }
-      .x-tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; justify-content: space-around; align-items: center; width: 100%; height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: #000; border-top: 1px solid var(--x-line); }
+      .x-tabbar { position: fixed; left: 16px; right: 16px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 50; display: flex; justify-content: space-around; align-items: center; height: 60px; border-radius: 999px; background: rgba(28,28,30,.72); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 12px 32px rgba(0,0,0,.45); -webkit-backdrop-filter: blur(20px) saturate(160%); backdrop-filter: blur(20px) saturate(160%); }
       .x-tab { background: none; border: 0; color: #8e8e93; padding: 6px 4px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10px; font-weight: 500; min-width: 56px; }
       .x-tab.on { color: #fa7e1e; }
       .x-tab span { font-size: 10px; line-height: 1; }
@@ -189,9 +189,9 @@
       .x-hero2 { position: relative; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255, 255, 255, .12); }
       .x-hero2__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
       .x-hero2__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,.12) 40%, rgba(0,0,0,.74) 100%), linear-gradient(135deg, rgba(214,41,118,.30), rgba(250,126,30,.12) 55%, transparent); }
-      .x-hero2__body { position: relative; z-index: 1; padding: 22px 20px 18px; display: grid; gap: 10px; }
+      .x-hero2__body { position: relative; z-index: 1; padding: 28px 22px 24px; display: grid; gap: 14px; }
       .x-hero2__label { font-size: 12px; letter-spacing: .12em; color: rgba(255, 255, 255, .85); text-transform: uppercase; }
-      .x-hero2__lv { font-size: 26px; font-weight: 600; color: var(--lc, #fff); }
+      .x-hero2__lv { font-size: 30px; font-weight: 600; color: var(--lc, #fff); margin-top: -6px; }
       .x-hero2__lv span { font-size: 15px; font-weight: 400; color: rgba(255, 255, 255, .85); margin-left: 4px; }
       .x-hero2__when { font-size: 13px; color: rgba(255, 255, 255, .85); }
       .x-hero2__reason { font-size: 14px; line-height: 1.55; color: rgba(255, 255, 255, .88); }
@@ -204,14 +204,18 @@
       #view-map, #view-trends, #view-profile, #view-detail, #view-compare { padding-top: 10px; }
       .x-tophead[hidden] { display: none; }
       .x-tl { width: 100%; height: 84px; display: block; margin-top: 2px; }
-      .x-tl__cap { display: flex; justify-content: space-between; font-size: 11px; color: rgba(255, 255, 255, .75); margin-top: 2px; }
+      .x-tl__cap { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: #fff; margin-top: 6px; padding: 10px 12px; border-radius: 12px; background: rgba(250,126,30,.18); border: 1px solid rgba(250,126,30,.35); }
       .x-trend { padding: 20px 0; display: grid; gap: 10px; }
       .x-trend + .x-trend { border-top: 1px solid var(--x-line); }
       .x-trend h3 { font-size: 14px; font-weight: 600; color: #fafafa; display: flex; justify-content: space-between; }
       .x-trend h3 span { color: var(--x-dim); font-size: 12px; font-weight: 400; }
       .x-trend p { font-size: 13px; color: var(--x-dim); line-height: 1.5; }
       .x-trend p b { color: #fafafa; font-weight: 600; }
-      .x-diffbars { display: flex; align-items: flex-end; gap: 6px; height: 56px; }
+      .x-diffbars { display: flex; align-items: flex-end; gap: 6px; height: 84px; }
+      .x-diffcol { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; height: 100%; }
+      .x-diffcol b { font-size: 11px; color: #fff; font-weight: 600; }
+      .x-diffcol small { font-size: 10px; color: var(--x-dim); }
+      .x-diffcol i { width: 100%; }
       .x-diffbars i { flex: 1; border-radius: 3px 3px 0 0; background: linear-gradient(180deg, #fa7e1e, #d62976); min-height: 3px; }
       .x-prof { padding: 16px 0; }
       .x-prof + .x-prof { border-top: 0; }
@@ -233,7 +237,7 @@
       .x-title { font-size: 22px; font-weight: 600; color: #fafafa; margin: 6px 0 0; }
       .x-title small { display: block; font-size: 13px; font-weight: 400; color: var(--x-dim); margin-top: 4px; }
       .x-scoreblock { padding: 20px 0 4px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 20px; align-items: center; }
-      .x-scoreblock .x-hero2__score { font-size: 40px; }
+      .x-scoreblock .x-hero2__score { font-size: 48px; }
       .x-prob { font: var(--type-label); color: var(--x-text); margin-top: 6px; }
       .x-kv { display: grid; gap: 0; }
       .x-kv__row { display: flex; align-items: center; gap: 10px; padding: 13px 0; font-size: 14px; color: #fafafa; }
@@ -316,6 +320,14 @@
             </div>
             <p class="fineprint">中央气象台 风云四号B 真彩色云图，以所选位置为中心（红点），每 15 分钟一帧，夜间为红外合成。时间为北京时间。</p>
           </div>
+        </section>
+        <section class="x-sec" id="mapInfo" aria-label="当前位置云况">
+          <h2 class="x-h">当前位置云况 <small>下一场</small></h2>
+          <div id="mapBox"><p class="x-place">数据加载后这里会显示下一场的分数、最佳观赏时间和云层情况。</p></div>
+        </section>
+        <section class="x-sec" aria-label="怎么看云图">
+          <h2 class="x-h">怎么看云图</h2>
+          <p class="x-modelnote">红点是你选的位置。日落看红点西边、日出看东边：那一侧云少，阳光才照得到本地中高云；本地有一层中高云当画布、低云别太厚，颜色就容易烧起来。拖动上方时间轴可以看云往哪边移动。</p>
         </section>
       </div>
       <div id="view-trends" class="x-view" hidden>
@@ -576,14 +588,16 @@
       const typeName = (t) => (t === "sunrise" ? "日出" : "日落");
       const dayName = (e) => (e.day === 0 ? "今天" : e.day === 1 ? "明天" : wk(e.t));
 
-      function sparkline(vals, gid) {
+      function sparkline(vals, gid, labels) {
         const g = gid || "spg";
-        const W = 320, H = 56;
-        const pts = vals.map((v, i) => [8 + (i * (W - 16)) / Math.max(1, vals.length - 1), H - 6 - (Math.max(0, Math.min(100, v)) / 100) * (H - 14)]);
+        const W = 320, H = labels ? 76 : 56, bot = labels ? 54 : H;
+        const pts = vals.map((v, i) => [16 + (i * (W - 32)) / Math.max(1, vals.length - 1), bot - 6 - (Math.max(0, Math.min(100, v)) / 100) * (bot - 14)]);
         const line = pts.map((q, i) => (i ? "L" : "M") + q[0].toFixed(1) + " " + q[1].toFixed(1)).join(" ");
-        const area = line + ` L${pts[pts.length - 1][0].toFixed(1)} ${H} L${pts[0][0].toFixed(1)} ${H} Z`;
+        const area = line + ` L${pts[pts.length - 1][0].toFixed(1)} ${bot} L${pts[0][0].toFixed(1)} ${bot} Z`;
         const dots = pts.map((q) => `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="3" fill="#fff"/>`).join("");
-        return `<svg class="x-spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path d="${area}" fill="url(#${g})"/><path d="${line}" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>${dots}</svg>`;
+        const labs = labels ? pts.map((q, i) => `<text x="${q[0].toFixed(1)}" y="${H - 6}" font-size="10" fill="rgba(255,255,255,.65)" text-anchor="middle">${labels[i] || ""}</text>`).join("") : "";
+        const scores = labels ? pts.map((q, i) => `<text x="${q[0].toFixed(1)}" y="${Math.max(10, q[1] - 8).toFixed(1)}" font-size="10" fill="#fff" text-anchor="middle">${vals[i]}</text>`).join("") : "";
+        return `<svg class="x-spark" style="height:${H}px" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path d="${area}" fill="url(#${g})"/><path d="${line}" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>${dots}${scores}${labs}</svg>`;
       }
       // 逐小时评分（与 compute() 同一套计分规则，供日落前后时间轴用）
       function scoreAt(tstr, type) {
@@ -662,6 +676,17 @@
           $("nextBox").innerHTML = `<p class="x-place">暂无可用的预报。</p>`;
         }
 
+        const mb = $("mapBox");
+        if (mb) {
+          if (nx) {
+            const sMin = (+nx.t.slice(11, 13)) * 60 + (+nx.t.slice(14, 16));
+            const fmtM = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+            mb.innerHTML = `<div class="x-scoreblock"><div class="x-hero2__score">${nx.score}</div><div><p class="x-next__lv" style="--lc:var(--x-l${lvIdx(nx.score)})">${LV[lvIdx(nx.score)][1]}</p><p class="x-prob">${dayName(nx)}${typeName(nx.type)} · ${fmtDate(nx.t)} ${nx.t.slice(11, 16)}</p></div></div>` +
+              `<p class="x-tl__cap"><span>最佳观赏 ${fmtM(sMin - 30)}–${fmtM(sMin + 30)}</span><span>${typeName(nx.type)} ${nx.t.slice(11, 16)}</span></p>` +
+              `<p class="x-next__reason" style="border:0;padding:12px 0 4px">${nx.reason}</p>` +
+              bar("本地低云", nx.v.low) + bar("本地中云", nx.v.mid) + bar("本地高云", nx.v.high) + bar((nx.type === "sunset" ? "西侧" : "东侧") + "低+中云", nx.v.far);
+          } else mb.innerHTML = `<p class="x-place">暂无可用的预报。</p>`;
+        }
         let html = '<div class="x-days">';
         for (let j = 0; j < 7; j++) {
           const pair = events.filter((e) => e.day === j), ref = pair.find((e) => e.t);
@@ -681,26 +706,30 @@
 
       function renderTrends() {
         const box = $("trendBox"); if (!box) return;
-        const ss = [], sr = [];
+        const ss = [], sr = [], ssL = [], srL = [];
+        const dlab = (e) => e && e.t ? `${+e.t.slice(5, 7)}/${+e.t.slice(8, 10)} ${wk(e.t).slice(1)}` : "";
         for (let j = 0; j < 7; j++) {
           const a = events.find((x) => x.day === j && x.type === "sunset" && x.score != null);
           const b = events.find((x) => x.day === j && x.type === "sunrise" && x.score != null);
-          ss.push(a ? a.score : null); sr.push(b ? b.score : null);
+          if (a) { ss.push(a.score); ssL.push(dlab(a)); }
+          if (b) { sr.push(b.score); srL.push(dlab(b)); }
         }
-        const ssF = ss.filter((v) => v != null), srF = sr.filter((v) => v != null);
+        const ssF = ss, srF = sr;
         if (!ssF.length && !srF.length) { box.innerHTML = ""; return; }
         const best = events.filter((x) => x.type === "sunset" && x.score != null).sort((x, y) => y.score - x.score).slice(0, 2);
-        const diffs = [];
+        const diffs = [], diffL = [];
         for (let j = 0; j < 7; j++) {
           const e = events.find((x) => x.day === j && x.type === "sunset" && x.models && x.models.length === 2);
           diffs.push(e ? Math.abs(e.models[0].s - e.models[1].s) : 0);
+          const ref = events.find((x) => x.day === j && x.t);
+          diffL.push(ref ? `${+ref.t.slice(5, 7)}/${+ref.t.slice(8, 10)}` : "");
         }
         const avgD = diffs.length ? Math.round(diffs.reduce((x, y) => x + y, 0) / diffs.length) : 0;
         const mxD = Math.max.apply(null, diffs.concat([1]));
         box.innerHTML =
-          `<div class="x-trend"><h3>日落指数趋势 <span>7 天</span></h3>${ssF.length > 1 ? sparkline(ssF, "spg-ss") : ""}<p>最高 <b>${Math.max.apply(null, ssF)} 分</b> · 最低 <b>${Math.min.apply(null, ssF)} 分</b></p></div>` +
-          `<div class="x-trend"><h3>日出指数趋势 <span>7 天</span></h3>${srF.length > 1 ? sparkline(srF, "spg-sr") : ""}<p>最高 <b>${Math.max.apply(null, srF)} 分</b> · 最低 <b>${Math.min.apply(null, srF)} 分</b></p></div>` +
-          `<div class="x-trend link" data-open-compare="1"><h3>EC / GFS 差异 <span>日落 · 绝对分差</span></h3><div class="x-diffbars">${diffs.map((d) => `<i style="height:${Math.max(3, Math.round((d / mxD) * 52))}px" title="${d} 分"></i>`).join("")}</div><p>平均差异 <b>${avgD} 分</b> · ${avgD <= 10 ? "两模型较一致，预测较稳定" : avgD <= 20 ? "两模型有分歧，以 EC 为准更稳" : "两模型分歧较大，临近再看"}</p></div>` +
+          `<div class="x-trend"><h3>日落指数趋势 <span>7 天</span></h3>${ssF.length > 1 ? sparkline(ssF, "spg-ss", ssL) : ""}<p>最高 <b>${Math.max.apply(null, ssF)} 分</b> · 最低 <b>${Math.min.apply(null, ssF)} 分</b></p></div>` +
+          `<div class="x-trend"><h3>日出指数趋势 <span>7 天</span></h3>${srF.length > 1 ? sparkline(srF, "spg-sr", srL) : ""}<p>最高 <b>${Math.max.apply(null, srF)} 分</b> · 最低 <b>${Math.min.apply(null, srF)} 分</b></p></div>` +
+          `<div class="x-trend link" data-open-compare="1"><h3>EC / GFS 差异 <span>日落 · 绝对分差</span></h3><div class="x-diffbars">${diffs.map((d, i) => `<span class="x-diffcol"><b>${d}</b><i style="height:${Math.max(3, Math.round((d / mxD) * 44))}px" title="${d} 分"></i><small>${diffL[i]}</small></span>`).join("")}</div><p>平均差异 <b>${avgD} 分</b> · ${avgD <= 10 ? "两模型较一致，预测较稳定" : avgD <= 20 ? "两模型有分歧，以 EC 为准更稳" : "两模型分歧较大，临近再看"}</p></div>` +
           `<div class="x-trend"><h3>最佳观赏日期</h3><p>${best.map((e) => `<b>${fmtDate(e.t)} ${dayName(e)}</b> 日落 <b>${e.score} 分 ${LV[lvIdx(e.score)][1]}</b>`).join("；")}</p></div>`;
       }
       $("weekBox").addEventListener("click", (e) => {
