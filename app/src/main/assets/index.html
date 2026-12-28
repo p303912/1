@@ -33,9 +33,9 @@
       @keyframes x-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
       .x-fade { animation: x-in .55s ease-out both; }
       .x-d1 { animation-delay: .05s; } .x-d2 { animation-delay: .13s; } .x-d3 { animation-delay: .21s; }
-      .x-view[hidden] { display: none; }
+      .x-view[hidden] { display: none !important; }
       .x-view { min-width: 0; width: 100%; }
-      #view-home { display: flex; flex-direction: column; padding-top: 20px; }
+      #view-home:not([hidden]) { display: flex; flex-direction: column; padding-top: 20px; }
       #view-home #place { order: 1; } #view-home #next { order: 2; }
       #view-home #model { order: 3; } #view-home #week { order: 4; } #view-home #spots { order: 5; }
       #view-map, #view-trends, #view-profile, #view-detail, #view-compare { padding-top: 20px; }
@@ -323,8 +323,8 @@
         display: grid; gap: 8px; font-size: 11px; line-height: 1.8; color: var(--d-dim); letter-spacing: .05em; }
       .x-foot .d-foot__line { font-family: var(--serif); font-size: 14px; color: var(--d-sub); letter-spacing: .14em; }
       /* 底部导航：液态玻璃悬浮胶囊（半透明 + 强模糊饱和 + 镜面高光 + 折射描边） */
-      .x-tabbar { position: fixed; left: 18px; right: 18px;
-        bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 50; display: flex;
+      .x-tabbar { position: fixed; left: 18px; right: 18px; pointer-events: auto;
+        bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 999; display: flex;
         justify-content: space-around; align-items: stretch; height: 68px; padding: 6px;
         border-radius: 999px;
         background: linear-gradient(135deg, rgba(255,253,249,.55), rgba(250,240,230,.28) 45%, rgba(245,164,138,.20));
@@ -338,11 +338,12 @@
         background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0));
         pointer-events: none; }
       .x-tab { flex: 1; background: none; border: 0; color: #A08B76; padding: 7px 4px 3px; cursor: pointer;
+        pointer-events: auto; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
         display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
         font-size: 10px; letter-spacing: .18em; position: relative; border-radius: 999px;
         transition: transform .18s ease, color .2s, background .25s, box-shadow .25s; }
-      .x-tab svg { display: block; width: 22px; height: 22px; position: relative; z-index: 1; }
-      .x-tab span { position: relative; z-index: 1; }
+      .x-tab svg { display: block; width: 22px; height: 22px; position: relative; z-index: 1; pointer-events: none; }
+      .x-tab span { position: relative; z-index: 1; pointer-events: none; }
       .x-tab:active { transform: scale(.92); }
       .x-tab.on { color: var(--d-orange);
         background: linear-gradient(145deg, rgba(255,255,255,.75), rgba(245,164,138,.28));
